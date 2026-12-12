@@ -1,5 +1,7 @@
 # spec.md · <기능 이름>
 
+**Story**: `[US n-m] <스토리 제목>` · **Intent**: [intent.md](./intent.md)
+
 <!--
 spec.md 템플릿 (Chapter 03 19~20페이지)
 - 유저 스토리는 intent.md를 쓰기 전에 정한 것을 그대로 옮긴다.
@@ -7,6 +9,7 @@ spec.md 템플릿 (Chapter 03 19~20페이지)
 - AC마다 짧은 이름을 붙인다. AC ID는 US-n-m/AC-k, 인수 테스트에는 // AC: US-n-m/AC-k 주석을 단다.
 - Then은 화면에서 확인할 수 있게 쓴다. 보이지 않아야 할 것도 And로 적을 수 있다.
 - 정하지 않은 정책은 AC로 쓰지 말고 [NEEDS CLARIFICATION]에 남긴다.
+- Story 줄에는 폴더 이름을 그대로 적는다. 폴더 이름이 기준이다.
 - 다 쓴 뒤 이 주석은 지운다.
 -->
 

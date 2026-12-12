@@ -1,4 +1,6 @@
-# plan.md · [US n-m] <스토리 제목>
+# plan.md · <기능 이름>
+
+**Story**: `[US n-m] <스토리 제목>` · **Spec**: [spec.md](./spec.md) · **Intent**: [intent.md](./intent.md)
 
 <!--
 plan.md 템플릿 (Chapter 09 10페이지 · Chapter 12)
