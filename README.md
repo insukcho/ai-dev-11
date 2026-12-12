@@ -1,10 +1,10 @@
 # AI Dev 11 강의 템플릿
 
-FastCampus **AI Dev 11** 강의에서 기능을 정의하고, 요구사항을 구체화한 뒤 구현 계획을 세울 때 사용하는 문서 템플릿 저장소입니다. 애플리케이션 소스 코드나 실행 환경은 포함하지 않습니다.
+FastCampus **AI와 개발하는 11가지 원칙** 강의에서 사용할 실습 파일 공유용 레파지토리입니다.
 
 ## 강의
 
-[FastCampus AI Dev 11 강의 바로가기](https://fastcampus.co.kr/data_online_aidev11)
+[FastCampus AI와 개발하는 11가지 원칙 강의 바로가기](https://fastcampus.co.kr/data_online_aidev11)
 
 ## 저장소 구성
 
@@ -29,3 +29,7 @@ intent/
 ## 라이선스
 
 이 저장소는 [MIT License](./LICENSE)에 따라 배포됩니다.
+
+## 문의
+
+조인석: isi.cho@gmail.com
