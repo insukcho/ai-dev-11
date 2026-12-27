@@ -1,6 +1,6 @@
 ## 15 페이지
 
-```makrdown
+```markdown
 ESLint를 설정하고, package.json에 lint와 check를 추가해줘.
 - check는 check:ac → lint → test 순서로 실행
 - 검사 대상은 src/와 tests/
