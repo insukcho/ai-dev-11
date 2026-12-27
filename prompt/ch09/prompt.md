@@ -15,8 +15,7 @@ US 2-4 성장 회고의 intent.md, spec.md, plan.md를 써줘.
 - 근거: userstory.md, wireframes/ 두 장, intent/_template
 - 서버가 없으니 멘토에게 가는 알림은 범위 밖으로 두기
 - plan.md의 첫 태스크는 인수 테스트 작성
-문서까지만 쓰고 멈춰.ICATION]에 남기기
-spec.md까지만 쓰고 멈춰.
+문서까지만 쓰고 멈춰.
 ```
 
 ```markdown
