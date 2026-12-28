@@ -1,4 +1,4 @@
-## 7페이지
+## 7 페이지
 
 ```markdown
 src/mentors/filter.ts의 timeDiff 함수를
