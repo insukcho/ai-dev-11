@@ -8,7 +8,16 @@ filter.ts에서 다시 내보내고, 다른 파일은 바꾸지 마.
 끝나면 npm run check 결과를 보여줘.
 ```
 
-## 11 페이지
+## 9 페이지
+
+```markdown
+package.json의 check에 npm run typecheck를 lint 앞에 넣어줘.
+CI가 검사를 단계별로 실행한다면 ci.yml에도 같은 순서로 넣어줘.
+CLAUDE.md의 check 설명도 맞춰줘.
+npm run check 결과를 보여주고, 통과하면 PR로 올려줘. 병합은 하지 마.
+```
+
+## 12 페이지
 
 ```markdown
 배포 사이트에서 Mina를 누르면 프로필이 보여.
@@ -28,7 +37,7 @@ vite.config.ts의 base를 로컬에서도
 새 테스트만 돌려 실패(Red)를 보여줘.
 ```
 
-## 13 페이지
+## 14 페이지
 
 ```markdown
 강의 시연용 버그를 하나 심어줘. src/mentors/filter.ts의 filterMentors에서 시간대 조건 한 줄을 아래로 바꿔줘.
@@ -37,7 +46,7 @@ vite.config.ts의 base를 로컬에서도
 통과하면 chore/timezone-filter 브랜치에 "시간대 필터 조건 수정"으로 커밋하고 gh CLI로 PR을 만들어줘. 병합은 하지 마.
 ```
 
-## 15 페이지
+## 16 페이지
 
 ```markdown
 아래 운영 제보를 gh CLI로 GitHub 이슈로 등록해줘.
@@ -46,7 +55,7 @@ vite.config.ts의 base를 로컬에서도
 등록하기 전에 제목과 본문을 먼저 보여주고, 코드는 바꾸지 마.
 ```
 
-## 17 페이지
+## 18 페이지
 
 ```markdown
 src/pages/mentor-search.ts에서 filterMentors를 부르는 곳의 앞과 뒤에 콘솔 로그를 찍어줘.
@@ -55,7 +64,7 @@ src/pages/mentor-search.ts에서 filterMentors를 부르는 곳의 앞과 뒤에
 로그만 추가하고 동작은 바꾸지 마.
 ```
 
-## 20 페이지
+## 21 페이지
 
 ```markdown
 이슈 #12의 수정을 PR로 올려줘.
@@ -64,7 +73,7 @@ PR 본문에는 원인, 수정 내용, 확인 방법을 적고 마지막 줄에 
 병합은 하지 마. 내가 확인하고 할게.
 ```
 
-## 21 페이지
+## 22 페이지
 
 ```markdown
 ## 이슈와 PR
