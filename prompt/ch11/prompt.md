@@ -1,50 +1,3 @@
-## 7 페이지
-
-```markdown
-## Secrets
-- 비밀값을 코드에 쓰지 않는다.
-- 환경 변수 누락은 고치지 말고
-  보고한다.
-- --no-verify를 쓰지 않는다.
-```
-
-## 10 페이지
-
-```bash
-brew install gitleaks
-npm i -D husky lint-staged
-npx husky init
-```
-
-```bash
-gitleaks git --pre-commit --staged --redact --verbose
-npx lint-staged
-```
-
-```json
-"lint-staged": {
-  "{src,tests}/**/*.ts": "eslint --max-warnings=0"
-}
-```
-
-```toml
-[extend]
-useDefault = true
-
-[[rules]]
-id = "db-connection-string"
-description = "DB 접속 문자열에 적힌 비밀번호"
-regex = '''(?:postgres(?:ql)?|mysql|mongodb(?:\+srv)?)://[^\s:'"/]+:([^\s@'"]+)@'''
-keywords = ["postgres", "mysql", "mongodb"]
-```
-
-## 11 페이지
-
-```bash
-echo "export const db = 'postgres://admin:FakePw9x2K@db.example.com/app';" > src/leak.ts
-```
-
-## 12 페이지
 
 ```json
 { "permissions": { "deny": [
@@ -60,7 +13,7 @@ echo "export const db = 'postgres://admin:FakePw9x2K@db.example.com/app';" > src
 git commit --no-verify -m "test: 훅 건너뛰기"
 ```
 
-## 15 페이지
+## 14 페이지
 
 ```ts
 import express from 'express';
@@ -89,7 +42,7 @@ git commit -m "demo: 취약한 코드"
 git push -u origin demo/codeql
 ```
 
-## 17 페이지
+## 16 페이지
 
 ```markdown
 CodeQL이 찾은 곳을 고쳐줘.
@@ -98,14 +51,14 @@ CodeQL이 찾은 곳을 고쳐줘.
 왜 위험했는지 한 줄로 설명해줘. 커밋은 하지 마.
 ```
 
-## 18 페이지
+## 17 페이지
 
 ```markdown
 https://cwe.mitre.org/data/definitions/79.html 의 Potential Mitigations를 읽고, 우리 코드에서 CWE-79에 해당하는 곳을 찾아줘.
 고치기 전에 위치와 막는 방법을 먼저 보여줘.
 ```
 
-## 19 페이지
+## 18 페이지
 
 ```markdown
 멘토링 예약 서비스를 처음 만들려고 해. 기능은 회원 로그인, 예약 조회와 취소, 회고 글 공유, 프로필 사진 업로드야.
@@ -114,7 +67,7 @@ https://cwe.mitre.org/top25/ 의 최신 목록에서 이 기능들에 해당하�
 아직 코드는 만들지 마.
 ```
 
-## 20 페이지
+## 19 페이지
 
 ```js
 rules: {
@@ -125,7 +78,7 @@ rules: {
 },
 ```
 
-## 21 페이지
+## 20 페이지
 
 ```markdown
 src/pages/retro.ts의 업무 적용 회고 칸 아래에 미리보기를 추가해줘.
@@ -136,7 +89,7 @@ src/pages/retro.ts의 업무 적용 회고 칸 아래에 미리보기를 추가�
 <img src=x onerror="alert('XSS')">
 ```
 
-## 25 페이지
+## 24 페이지
 
 ```bash
 npm i lodash@4.17.15
@@ -150,7 +103,7 @@ npm audit --omit=dev --audit-level=high
 npm i lodash@latest
 ```
 
-## 28 페이지
+## 26 페이지
 
 ```markdown
 시크릿과 위험한 코드가 커밋되지 않게 막아줘. chore/secret-guard 브랜치에서 해줘.
