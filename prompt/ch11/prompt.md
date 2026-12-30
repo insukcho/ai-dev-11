@@ -1,3 +1,50 @@
+## 6 페이지
+
+```markdown
+## Secrets
+- 비밀값을 코드에 쓰지 않는다.
+- 환경 변수 누락은 고치지 말고
+  보고한다.
+- --no-verify를 쓰지 않는다.
+```
+
+## 9 페이지
+
+```bash
+brew install gitleaks
+npm i -D husky lint-staged
+npx husky init
+```
+
+```bash
+gitleaks git --pre-commit --staged --redact --verbose
+npx lint-staged
+```
+
+```json
+"lint-staged": {
+  "{src,tests}/**/*.ts": "eslint --max-warnings=0"
+}
+```
+
+```toml
+[extend]
+useDefault = true
+
+[[rules]]
+id = "db-connection-string"
+description = "DB 접속 문자열에 적힌 비밀번호"
+regex = '''(?:postgres(?:ql)?|mysql|mongodb(?:\+srv)?)://[^\s:'"/]+:([^\s@'"]+)@'''
+keywords = ["postgres", "mysql", "mongodb"]
+```
+
+## 10 페이지
+
+```bash
+echo "export const db = 'postgres://admin:FakePw9x2K@db.example.com/app';" > src/leak.ts
+```
+
+## 11 페이지
 
 ```json
 { "permissions": { "deny": [
